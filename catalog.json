@@ -1,0 +1,41 @@
+{
+  "schema_version": 1,
+  "skills": [
+    {
+      "id": "color-decompression",
+      "title": "Color Decompression",
+      "version": "0.3.0",
+      "category": "Design & imaging",
+      "description": "Recover likely intended digital colors from degraded images, with evidence and uncertainty.",
+      "status": "available",
+      "source": "skills/color-decompression/SKILL.md",
+      "download": "downloads/color-decompression-v0.3.0.zip",
+      "archive_bytes": 29320,
+      "archive_git_blob": "a65ce223117a31d1aa698c89ca7d4783a4cc75ce"
+    },
+    {
+      "id": "vector-drawing-geometric-inference",
+      "title": "Vector Drawing & Geometric Inference",
+      "version": "1.0",
+      "category": "Design & imaging",
+      "description": "Translate annotated visual intent into precise, editable vector geometry.",
+      "status": "available",
+      "source": "skills/vector-drawing-geometric-inference/SKILL.md",
+      "download": "downloads/vector-drawing-geometric-inference-v1.0.zip",
+      "archive_bytes": 8736,
+      "archive_git_blob": "ad6fbc3c0cf0b71b79f4758bf88d962d78f78de4"
+    },
+    {
+      "id": "dual-track-editorial",
+      "title": "Dual-Track Editorial",
+      "version": "1.0",
+      "category": "Writing & research",
+      "description": "Maintain a concise argument and a synchronized evidence master.",
+      "status": "available",
+      "source": "skills/dual-track-editorial/SKILL.md",
+      "download": "downloads/dual-track-editorial-v1.0.zip",
+      "archive_bytes": 16596,
+      "archive_git_blob": "50709b95a4671fdc5f03b44b821455f480747d17"
+    }
+  ]
+}

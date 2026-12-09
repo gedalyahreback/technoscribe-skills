@@ -1,0 +1,14 @@
+sector,hsl_hue_degrees,example_descriptors_nonexclusive,published_family_signed_rgb,policy
+red,345–15,"red, scarlet, burgundy, rose pink",not verified,identity unless validated local correction; stratify by lightness/chroma
+orange,15–45,"orange, coral, rust, peach, brown",not verified,identity unless validated local correction; stratify by lightness/chroma
+yellow,45–75,"yellow, gold, amber, cream, beige",not verified,identity unless validated local correction; stratify by lightness/chroma
+yellow-green,75–105,"chartreuse, lime, olive",not verified,identity unless validated local correction; stratify by lightness/chroma
+green,105–135,"green, forest, sage",not verified,identity unless validated local correction; stratify by lightness/chroma
+spring-green,135–165,"mint, emerald, sea green",not verified,identity unless validated local correction; stratify by lightness/chroma
+cyan,165–195,"cyan, aqua, turquoise, teal, blue-gray",not verified,identity unless validated local correction; stratify by lightness/chroma
+azure,195–225,"petrol, sky, steel blue",not verified,identity unless validated local correction; stratify by lightness/chroma
+blue,225–255,"blue, navy, cobalt",not verified,identity unless validated local correction; stratify by lightness/chroma
+violet,255–285,"indigo, violet, lavender",not verified,identity unless validated local correction; stratify by lightness/chroma
+magenta,285–315,"purple, magenta, mauve",not verified,identity unless validated local correction; stratify by lightness/chroma
+rose,315–345,"fuchsia, pink, plum",not verified,identity unless validated local correction; stratify by lightness/chroma
+achromatic,not applicable,"black, gray, white; near-neutral hue unreliable",not verified,identity unless validated local correction; stratify by lightness/chroma
